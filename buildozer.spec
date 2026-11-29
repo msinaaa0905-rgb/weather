@@ -5,7 +5,7 @@ package.domain = com.sinaai
 source.dir = .
 source.include_exts = py,kv,png,jpg,atlas
 version = 1.0.0
-requirements = python3,kivy,kivy_garden.mapview
+requirements = python3==3.12.10,hostpython3==3.12.10,kivy,kivy_garden.mapview
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET,ACCESS_NETWORK_STATE
